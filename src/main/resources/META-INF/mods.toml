@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,)" # 1.20.1 için Forge sürüm aralığı
+license="Her Hakkı Saklıdır"
+
+[[mods]]
+modId="solar_apocalypse"
+version="1.0.0"
+displayName="Güneş Kıyameti"
+description='''
+Güneş yavaşça büyüyor ve dünyayı yok ediyor. Hayatta kalabilir misin?
+'''
+
+[[dependencies.solar_apocalypse]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.solar_apocalypse]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,)"
+    ordering="NONE"
+    side="BOTH"
